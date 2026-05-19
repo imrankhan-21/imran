@@ -1,0 +1,18 @@
+.a1{
+    background-color: red;
+    padding: 8px;
+    width: 80px;
+    height: 65px;
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+    box-shadow: 1px 1px 4px black;
+}
+.a1:hover{
+    opacity: 0.7;
+    width: 82px;
+    transition: width 0.2s;
+}
+.a1:active{
+background-color: aquamarine;
+}
